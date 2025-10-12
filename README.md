@@ -1,11 +1,14 @@
 ISO-NE Energy Market Analysis
+-----------------------------
 
 This project analyzes ISO New England’s Day-Ahead (DA) and Real-Time (RT) energy market offer data. It covers data ingestion, cleaning, collation, and exploratory analysis to support research on market dynamics, bidding behavior, and generation economics.
 
 
 Project Structure
+-----------------
 
 iso-ne-energy-analysis/
+
 ├─ data/
 
 │  ├─ raw/         # Original CSV datasets
@@ -24,6 +27,7 @@ iso-ne-energy-analysis/
 
 
 Setup Instructions
+------------------
 
 1. Clone the repository:
 git clone https://github.com/bharathsyamala/iso-ne-energy-analysis.git
@@ -38,6 +42,7 @@ jupyter lab
 
 
 Tools
+-----
 
 - Python (Pandas, NumPy, Plotly)
 
@@ -45,6 +50,7 @@ Tools
 
 
 Data Source
+-----------
 
 Public ISO-NE data: 
 - Day-Ahead Energy Offer Data: https://www.iso-ne.com/isoexpress/web/reports/pricing/-/tree/day-ahead-energy-offer-data
